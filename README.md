@@ -14,25 +14,25 @@ x install flink
 
 ## Code insight
 
-Total: **2,629,490** lines of code across **17524** files in the top 5 languages.
+Total: **2,632,501** lines of code across **17542** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,853,879 | 535,347 | 364,155 | 15215 |
-| Scala | 214,139 | 36,641 | 30,017 | 1015 |
-| Xml | 189,119 | 9,832 | 3,782 | 487 |
-| Json | 153,555 | 0 | 2 | 437 |
+| Java | 1,856,501 | 535,948 | 364,645 | 15231 |
+| Scala | 214,162 | 36,647 | 30,022 | 1015 |
+| Xml | 189,254 | 9,832 | 3,782 | 487 |
+| Json | 153,786 | 0 | 2 | 439 |
 | Python | 92,108 | 8,084 | 15,716 | 370 |
 
 ## OpenSSF Scorecard
 
-Overall score: **5.7 / 10**
+Overall score: **5.6 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,505 · **Forks**: 14,134 · **Open issues**: 0 · **Contributors**: 1,423
+- **Stars**: 26,510 · **Forks**: 14,135 · **Open issues**: 0 · **Contributors**: 1,423
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 12826 · **Open PRs**: 463 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39004
+- **Releases**: 0 · **Merged PRs**: 12835 · **Open PRs**: 475 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39010
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 309 | 140 | 0 | 0 | 196 |
-| last60d | 2026-10-01 | 0 | 560 | 222 | 0 | 0 | 384 |
-| 90d | 2026-09-01 | 0 | 773 | 267 | 0 | 0 | 549 |
-| last180d | 2026-06-03 | 0 | 1304 | 358 | 0 | 0 | 1020 |
-| 360d | 2025-12-05 | 0 | 1970 | 423 | 0 | 0 | 1702 |
-| last720d | 2024-12-10 | 0 | 3072 | 459 | 0 | 0 | 2814 |
+| 30d | 2026-11-01 | 0 | 316 | 151 | 0 | 0 | 202 |
+| last60d | 2026-10-02 | 0 | 560 | 229 | 0 | 0 | 390 |
+| 90d | 2026-09-02 | 0 | 772 | 279 | 0 | 0 | 555 |
+| last180d | 2026-06-04 | 0 | 1302 | 370 | 0 | 0 | 1026 |
+| 360d | 2025-12-06 | 0 | 1979 | 435 | 0 | 0 | 1708 |
+| last720d | 2024-12-11 | 0 | 3077 | 471 | 0 | 0 | 2817 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:48:14Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:30:52Z._
