@@ -2,29 +2,29 @@ about:
   description: "Apache Flink"
   license: Apache-2.0
   homepage: https://flink.apache.org/
-  head: baa408c
+  head: e78a2be
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T17:28:08Z
+  collectedAt: 2026-12-02T22:13:26Z
 timeline:
   created: 2014-06-07
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 26510
+  star: 26514
   watcher: 896
-  fork: 14135
+  fork: 14133
   release: 0
   contributor: 1423
-  pullRequest: 30203
+  pullRequest: 30228
   issue: 0
 language:
-  Java: 115045161
-  Scala: 10093803
+  Java: 115180030
+  Scala: 10094422
   Python: 4876206
   TypeScript: 819150
   Shell: 565611
@@ -39,79 +39,79 @@ language:
   Dockerfile: 7023
   Makefile: 5760
   Batchfile: 1863
-totalBytes: 132467868
+totalBytes: 132603356
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 316
-    openPR: 151
+    mergedPR: 293
+    openPR: 164
     closedIssue: 0
     openIssue: 0
-    commit: 202
+    commit: 215
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
-    mergedPR: 560
-    openPR: 229
+    mergedPR: 570
+    openPR: 242
     closedIssue: 0
     openIssue: 0
-    commit: 390
+    commit: 403
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 772
-    openPR: 279
+    mergedPR: 767
+    openPR: 291
     closedIssue: 0
     openIssue: 0
-    commit: 555
+    commit: 568
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 1302
-    openPR: 370
+    mergedPR: 1306
+    openPR: 381
     closedIssue: 0
     openIssue: 0
-    commit: 1026
+    commit: 1039
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
-    mergedPR: 1979
-    openPR: 435
+    mergedPR: 1990
+    openPR: 447
     closedIssue: 0
     openIssue: 0
-    commit: 1708
+    commit: 1721
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
-    mergedPR: 3077
-    openPR: 471
+    mergedPR: 3085
+    openPR: 483
     closedIssue: 0
     openIssue: 0
-    commit: 2817
+    commit: 2823
 total:
   release: 0
-  mergedPR: 12835
-  openPR: 475
+  mergedPR: 12846
+  openPR: 487
   closedIssue: 0
   openIssue: 0
-  commit: 39010
+  commit: 39023
 ---
 path: /home/runner/.x-repo/github.com/apache/flink
-collectedAt: 2026-12-01T17:30:21Z
+collectedAt: 2026-12-02T22:14:20Z
 loc:
   Java:
-    code: 1856501
-    comments: 535948
-    blanks: 364645
-    files: 15231
+    code: 1858803
+    comments: 536327
+    blanks: 364976
+    files: 15241
   Scala:
-    code: 214162
+    code: 214186
     comments: 36647
     blanks: 30022
     files: 1015
   Xml:
-    code: 189254
+    code: 189255
     comments: 9832
     blanks: 3782
     files: 487
@@ -247,7 +247,7 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 110385
+    comments: 110391
     blanks: 35999
     files: 885
   Text:
@@ -256,10 +256,10 @@ loc:
     blanks: 401
     files: 99
 total:
-  code: 2672338
-  comments: 729463
-  blanks: 469263
-  files: 19830
+  code: 2674665
+  comments: 729848
+  blanks: 469594
+  files: 19840
 ---
 date: "2026-11-30"
 repo:

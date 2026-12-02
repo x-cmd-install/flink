@@ -3,7 +3,7 @@
   visiblename: apache-flink
   version: 2.3.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Scalable batch and stream data processing
 - repo: homebrew
   srcname: apache-flink
@@ -15,7 +15,7 @@
 - repo: homebrew
   srcname: apache-flink@1
   visiblename: apache-flink@1
-  version: 1.20.5
+  version: 1.20.6
   origversion: null
   status: legacy
   summary: Scalable batch and stream data processing
@@ -24,7 +24,7 @@
   visiblename: flink
   version: 2.3.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Distributed stream processing framework
   maintainers:
     - mail@autophagy.io
@@ -94,7 +94,7 @@
 - repo: wikidata
   srcname: Q20714460
   visiblename: Apache Flink
-  version: 2.3.0
+  version: 2.3.1
   origversion: null
   status: newest
   summary: framework and distributed processing engine for stateful computations over unbounded and bounded data streams
