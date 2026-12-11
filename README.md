@@ -14,11 +14,11 @@ x install flink
 
 ## Code insight
 
-Total: **2,653,901** lines of code across **17616** files in the top 5 languages.
+Total: **2,652,083** lines of code across **17605** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,870,299 | 538,714 | 366,576 | 15296 |
+| Java | 1,868,481 | 538,393 | 366,316 | 15285 |
 | Scala | 214,747 | 36,763 | 30,072 | 1015 |
 | Xml | 190,504 | 9,892 | 3,782 | 491 |
 | Json | 154,617 | 0 | 2 | 444 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,515 · **Forks**: 14,134 · **Open issues**: 0 · **Contributors**: 1,426
+- **Stars**: 26,517 · **Forks**: 14,136 · **Open issues**: 0 · **Contributors**: 1,426
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 12932 · **Open PRs**: 464 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39094
+- **Releases**: 0 · **Merged PRs**: 12933 · **Open PRs**: 464 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39095
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 304 | 150 | 0 | 0 | 220 |
-| last60d | 2026-10-11 | 0 | 606 | 223 | 0 | 0 | 433 |
-| 90d | 2026-09-11 | 0 | 807 | 281 | 0 | 0 | 597 |
-| last180d | 2026-06-13 | 0 | 1316 | 369 | 0 | 0 | 1077 |
-| 360d | 2025-12-15 | 0 | 2062 | 433 | 0 | 0 | 1786 |
-| last720d | 2024-12-20 | 0 | 3142 | 460 | 0 | 0 | 2867 |
+| 30d | 2026-11-11 | 0 | 277 | 150 | 0 | 0 | 221 |
+| last60d | 2026-10-12 | 0 | 599 | 221 | 0 | 0 | 434 |
+| 90d | 2026-09-12 | 0 | 807 | 282 | 0 | 0 | 598 |
+| last180d | 2026-06-14 | 0 | 1314 | 368 | 0 | 0 | 1078 |
+| 360d | 2025-12-16 | 0 | 2062 | 433 | 0 | 0 | 1787 |
+| last720d | 2024-12-21 | 0 | 3142 | 460 | 0 | 0 | 2866 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:13:06Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:42:46Z._
