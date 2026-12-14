@@ -14,13 +14,13 @@ x install flink
 
 ## Code insight
 
-Total: **2,652,225** lines of code across **17605** files in the top 5 languages.
+Total: **2,653,444** lines of code across **17617** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,868,623 | 538,418 | 366,336 | 15285 |
+| Java | 1,869,729 | 538,787 | 366,565 | 15297 |
 | Scala | 214,747 | 36,763 | 30,072 | 1015 |
-| Xml | 190,504 | 9,892 | 3,782 | 491 |
+| Xml | 190,617 | 9,899 | 3,783 | 491 |
 | Json | 154,617 | 0 | 2 | 444 |
 | Python | 92,108 | 8,084 | 15,716 | 370 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,521 · **Forks**: 14,139 · **Open issues**: 0 · **Contributors**: 1,426
+- **Stars**: 26,525 · **Forks**: 14,140 · **Open issues**: 0 · **Contributors**: 1,426
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 12935 · **Open PRs**: 480 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39099
+- **Releases**: 0 · **Merged PRs**: 12942 · **Open PRs**: 479 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39104
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 245 | 157 | 0 | 0 | 170 |
-| last60d | 2026-10-14 | 0 | 588 | 237 | 0 | 0 | 404 |
-| 90d | 2026-09-14 | 0 | 797 | 295 | 0 | 0 | 557 |
-| last180d | 2026-06-16 | 0 | 1305 | 383 | 0 | 0 | 1057 |
-| 360d | 2025-12-18 | 0 | 2063 | 449 | 0 | 0 | 1784 |
-| last720d | 2024-12-23 | 0 | 3137 | 476 | 0 | 0 | 2869 |
+| 30d | 2026-11-14 | 0 | 250 | 157 | 0 | 0 | 173 |
+| last60d | 2026-10-15 | 0 | 586 | 235 | 0 | 0 | 411 |
+| 90d | 2026-09-15 | 0 | 791 | 292 | 0 | 0 | 564 |
+| last180d | 2026-06-17 | 0 | 1305 | 380 | 0 | 0 | 1064 |
+| 360d | 2025-12-19 | 0 | 2068 | 447 | 0 | 0 | 1791 |
+| last720d | 2024-12-24 | 0 | 3139 | 475 | 0 | 0 | 2869 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:58:45Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:34:50Z._
