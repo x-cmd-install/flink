@@ -14,14 +14,14 @@ x install flink
 
 ## Code insight
 
-Total: **2,657,103** lines of code across **17623** files in the top 5 languages.
+Total: **2,659,823** lines of code across **17636** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,870,299 | 538,897 | 366,654 | 15300 |
-| Scala | 214,702 | 36,763 | 30,071 | 1015 |
-| Xml | 190,617 | 9,899 | 3,783 | 491 |
-| Json | 157,725 | 0 | 2 | 447 |
+| Java | 1,870,882 | 539,080 | 366,751 | 15308 |
+| Scala | 214,704 | 36,763 | 30,071 | 1015 |
+| Xml | 191,734 | 9,915 | 3,783 | 492 |
+| Json | 158,743 | 0 | 2 | 451 |
 | Python | 92,108 | 8,084 | 15,716 | 370 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,523 · **Forks**: 14,139 · **Open issues**: 0 · **Contributors**: 1,426
+- **Stars**: 26,525 · **Forks**: 14,139 · **Open issues**: 0 · **Contributors**: 1,426
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 12961 · **Open PRs**: 476 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39118
+- **Releases**: 0 · **Merged PRs**: 12964 · **Open PRs**: 479 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39121
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 262 | 145 | 0 | 0 | 186 |
-| last60d | 2026-10-16 | 0 | 599 | 234 | 0 | 0 | 424 |
-| 90d | 2026-09-16 | 0 | 794 | 289 | 0 | 0 | 578 |
-| last180d | 2026-06-18 | 0 | 1319 | 378 | 0 | 0 | 1078 |
-| 360d | 2025-12-20 | 0 | 2086 | 445 | 0 | 0 | 1805 |
-| last720d | 2024-12-25 | 0 | 3153 | 472 | 0 | 0 | 2883 |
+| 30d | 2026-11-16 | 0 | 250 | 144 | 0 | 0 | 189 |
+| last60d | 2026-10-17 | 0 | 595 | 239 | 0 | 0 | 427 |
+| 90d | 2026-09-17 | 0 | 792 | 285 | 0 | 0 | 581 |
+| last180d | 2026-06-19 | 0 | 1319 | 377 | 0 | 0 | 1081 |
+| 360d | 2025-12-21 | 0 | 2088 | 445 | 0 | 0 | 1808 |
+| last720d | 2024-12-26 | 0 | 3152 | 475 | 0 | 0 | 2881 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:08:52Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:41:41Z._
