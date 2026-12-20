@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,529 · **Forks**: 14,139 · **Open issues**: 0 · **Contributors**: 1,426
+- **Stars**: 26,530 · **Forks**: 14,138 · **Open issues**: 0 · **Contributors**: 1,426
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 218 | 137 | 0 | 0 | 196 |
-| last60d | 2026-10-20 | 0 | 589 | 237 | 0 | 0 | 434 |
-| 90d | 2026-09-20 | 0 | 781 | 286 | 0 | 0 | 588 |
-| last180d | 2026-06-22 | 0 | 1318 | 378 | 0 | 0 | 1088 |
-| 360d | 2025-12-24 | 0 | 2096 | 446 | 0 | 0 | 1815 |
-| last720d | 2024-12-29 | 0 | 3160 | 476 | 0 | 0 | 2868 |
+| 30d | 2026-11-20 | 0 | 203 | 134 | 0 | 0 | 125 |
+| last60d | 2026-10-21 | 0 | 576 | 230 | 0 | 0 | 387 |
+| 90d | 2026-09-21 | 0 | 780 | 283 | 0 | 0 | 560 |
+| last180d | 2026-06-23 | 0 | 1316 | 377 | 0 | 0 | 1047 |
+| 360d | 2025-12-25 | 0 | 2096 | 446 | 0 | 0 | 1811 |
+| last720d | 2024-12-30 | 0 | 3157 | 476 | 0 | 0 | 2868 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:04:10Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:38:26Z._
