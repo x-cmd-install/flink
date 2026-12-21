@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,530 · **Forks**: 14,138 · **Open issues**: 0 · **Contributors**: 1,426
+- **Stars**: 26,534 · **Forks**: 14,138 · **Open issues**: 0 · **Contributors**: 1,426
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 12976 · **Open PRs**: 480 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39127
+- **Releases**: 0 · **Merged PRs**: 12983 · **Open PRs**: 479 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 203 | 134 | 0 | 0 | 125 |
-| last60d | 2026-10-21 | 0 | 576 | 230 | 0 | 0 | 387 |
-| 90d | 2026-09-21 | 0 | 780 | 283 | 0 | 0 | 560 |
-| last180d | 2026-06-23 | 0 | 1316 | 377 | 0 | 0 | 1047 |
-| 360d | 2025-12-25 | 0 | 2096 | 446 | 0 | 0 | 1811 |
-| last720d | 2024-12-30 | 0 | 3157 | 476 | 0 | 0 | 2868 |
+| 30d | 2026-11-21 | 0 | 206 | 136 | 0 | 0 | 130 |
+| last60d | 2026-10-22 | 0 | 577 | 221 | 0 | 0 | 392 |
+| 90d | 2026-09-22 | 0 | 785 | 284 | 0 | 0 | 565 |
+| last180d | 2026-06-24 | 0 | 1316 | 375 | 0 | 0 | 1052 |
+| 360d | 2025-12-26 | 0 | 2103 | 445 | 0 | 0 | 1816 |
+| last720d | 2024-12-31 | 0 | 3163 | 475 | 0 | 0 | 2871 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for flink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:38:26Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:40:25Z._
