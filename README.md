@@ -14,11 +14,11 @@ x install flink
 
 ## Code insight
 
-Total: **2,663,179** lines of code across **17654** files in the top 5 languages.
+Total: **2,663,553** lines of code across **17657** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 1,873,066 | 539,554 | 367,062 | 15321 |
+| Java | 1,873,440 | 539,622 | 367,113 | 15324 |
 | Scala | 214,724 | 36,766 | 30,071 | 1015 |
 | Xml | 192,075 | 9,931 | 3,783 | 493 |
 | Json | 159,337 | 0 | 2 | 455 |
@@ -42,22 +42,31 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 26,547 · **Forks**: 14,135 · **Open issues**: 0 · **Contributors**: 1,428
+- **Stars**: 26,549 · **Forks**: 14,139 · **Open issues**: 0 · **Contributors**: 1,429
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 13002 · **Open PRs**: 503 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39145
+- **Releases**: 0 · **Merged PRs**: 13010 · **Open PRs**: 511 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 39148
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 136 | 133 | 0 | 0 | 91 |
-| last60d | 2026-10-30 | 0 | 492 | 234 | 0 | 0 | 348 |
-| 90d | 2026-09-30 | 0 | 737 | 310 | 0 | 0 | 543 |
-| last180d | 2026-07-02 | 0 | 1275 | 400 | 0 | 0 | 986 |
-| 360d | 2026-01-03 | 0 | 2119 | 471 | 0 | 0 | 1816 |
-| last720d | 2025-01-08 | 0 | 3149 | 499 | 0 | 0 | 2851 |
+| 30d | 2026-11-30 | 0 | 131 | 134 | 0 | 0 | 93 |
+| last60d | 2026-10-31 | 0 | 483 | 240 | 0 | 0 | 351 |
+| 90d | 2026-10-01 | 0 | 738 | 317 | 0 | 0 | 546 |
+| last180d | 2026-07-03 | 0 | 1272 | 407 | 0 | 0 | 989 |
+| 360d | 2026-01-04 | 0 | 2125 | 479 | 0 | 0 | 1819 |
+| last720d | 2025-01-09 | 0 | 3147 | 507 | 0 | 0 | 2834 |
+
+## Distribution status
+
+Reported by **22** distros on [repology.org](https://repology.org/project/flink). **1** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.4.0` | ✅ latest |
+| Nix unstable | `2.3.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +77,4 @@ Install metadata for flink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:43:30Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:16:51Z._
